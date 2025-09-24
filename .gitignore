@@ -23,19 +23,23 @@ migrate_working_dir/
 # is commented out by default.
 #.vscode/
 
-# Flutter/Dart/Pub
+# Flutter/Dart
 .dart_tool/
 .packages
 .pub-cache/
 build/
 .idea/
 *.iml
-*.lock
+
+# Android
 android/.gradle/
+
+# iOS
 ios/Flutter/Flutter.framework
 ios/Flutter/Flutter.podspec
 ios/Pods/
 ios/Runner.xcworkspace/
+
 
 
 # Symbolication related
